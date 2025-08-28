@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap');
+
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: 'Comic Neue', cursive;
+}
+
+body {
+  background-color: #b8d0e4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+  color: #ff6b6b;
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.game-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  font-size: 1.2rem;
+  background-color: #f8f9fa;
+  padding: 0.8rem;
+  border-radius: 12px;
+}
+
+.current-player,  core {
+  background-color: transparent;
+}
+
+.score span {
+  margin: 0 10px;
+  background-color: transparent;
+}
+
+#current-player, # ore-x, #s re-o {
+  font-weight: bold;
+  background-color: transparent;
+}
+
+.game-board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 10px;
+  margin: 0 auto 1.5rem;
+  max-width: 300px;
+}
+
+.cell {
+  background-color: #f8f9fa;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.cell:hover {
+  background-color: #e9ecef;
+  transform: scale(1.05);
+}
+
+.cell:active {
+  background-color: #dbdee1;
+  transform: scale (0.95);
+}
+
+.game-status {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  min-height: 2rem;
+  color: #20c997;
+  font-weight: bold;
+}
+
+.controls button {
+  background-color: #4dabf7;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  margin: 0 0.5rem;
+  border-radius: 50px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.controls button:hover {
+  background-color: #339af0;
+  transform: translateY(-3px);
+}
+
+.controls button:active {
+  transform: translateY(1px);
+}
+
